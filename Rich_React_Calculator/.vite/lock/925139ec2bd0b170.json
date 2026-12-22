@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/home/richarddevitt/Documents/React Projects/React_Caclulator/React_Calculator/Rich_React_Calculator",
+  "configFile": null,
+  "mode": "development",
+  "pid": 25774,
+  "startTime": "linux:1797956719:892629",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
