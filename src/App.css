@@ -26,7 +26,7 @@
   max-width: 660px;
   padding: 16px;
   gap: 20px;
-  border: 20px solid black;
+  border: 5px solid black;
   align-self: center;
   height: 600px
 }

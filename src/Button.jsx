@@ -1,8 +1,8 @@
 
 
-export default function Button({ label }) {
+export default function Button({ label, onPress }) {
     return(
-        <button className="calc-button">
+        <button className="calc-button" onClick={onPress}>
             {label}
         </button>
     );

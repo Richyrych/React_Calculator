@@ -1,7 +1,7 @@
 
 
-export default function Display() {
+export default function Display({ value }) {
     return(
-        <div className="calc-display">This is the display</div>
+        <div className="calc-display">{value}</div>
     )
 }
