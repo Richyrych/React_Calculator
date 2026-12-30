@@ -1,8 +1,8 @@
 import Display from './Display.jsx'
 import Button from './Button.jsx'
 import { useState } from "react";
-
-
+import { calculateResult } from './calc_logic.js';
+import { clearCache } from './calc_logic.js';
 
 export default function Frame() {
 
@@ -30,9 +30,9 @@ export default function Frame() {
             <Button label='*' onPress={() => appendToExpression('*')} />
             <Button label='0' onPress={() => appendToExpression('0')} />
             <Button label='.' onPress={() => appendToExpression('.')} />
-            <Button label='=' onPress={() => appendToExpression('=')} />
+            <Button label='=' onPress={() => setExpression(String(calculateResult(expression)))} />
             <Button label='/' onPress={() => appendToExpression('/')} />
-            <Button label='CE' onPress={() => appendToExpression('CE')} />
+            <Button label='CE' onPress={() => setExpression('')} />
         </div>
         
         </div>
